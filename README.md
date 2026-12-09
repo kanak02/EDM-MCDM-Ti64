@@ -54,4 +54,4 @@ Code: MIT (see `LICENSE`). Data and figures: CC BY 4.0.
 
 ## Contact
 
-Ranjan Kumar Ghadai, Manipal Institute of Technology, Manipal Academy of Higher Education, Manipal, India (ranjan.ghadai@manipal.edu)
+Kanak Kalita, Manipal Institute of Technology, Manipal Academy of Higher Education, Manipal, India (kanak.kalita@manipal.edu)
